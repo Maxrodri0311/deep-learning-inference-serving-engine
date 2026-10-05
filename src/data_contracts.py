@@ -1,6 +1,6 @@
 """
 src/data_contracts.py - Contratos Declarativos y Esquemas de Telemetría (Pydantic v2)
-Gobernanza estricta para el sandbox de despliegue de modelos de Deep Learning en Inetum.
+Gobernanza estricta para el sandbox de despliegue de modelos de Deep Learning en Enterprise MSP Practice.
 """
 
 from typing import List, Optional, Dict, Any
@@ -23,7 +23,7 @@ class InferenceTelemetryEvent(BaseModel):
     cpu_utilization_pct: float = Field(..., ge=0.0, le=100.0, description="Porcentaje de utilización de CPU")
     accumulated_runtime_hours: float = Field(..., ge=0.0, description="Horas continuas de ejecución del pod en producción")
     latency_ms: float = Field(..., ge=0.0, description="Latencia end-to-end de inferencia medida en milisegundos")
-    sla_threshold_ms: float = Field(default=200.0, description="Umbral de SLA acordado con Inetum (200ms)")
+    sla_threshold_ms: float = Field(default=200.0, description="Umbral de SLA acordado con Enterprise MSP Practice (200ms)")
     is_sla_breached: int = Field(..., ge=0, le=1, description="1 si latency_ms > sla_threshold_ms, 0 en caso contrario")
     event_observed: int = Field(..., ge=0, le=1, description="1 si ocurrió degradación crítica/falla de SLA, 0 si la observación fue censurada (pod saludable)")
     timestamp: str = Field(default_factory=lambda: datetime.now(timezone.utc).isoformat(), description="Timestamp ISO-8601 del evento")
@@ -63,7 +63,7 @@ class CoxHazardFactor(BaseModel):
 
 
 class SurvivalAnalysisReport(BaseModel):
-    """Reporte formal de análisis de supervivencia para Inetum."""
+    """Reporte formal de análisis de supervivencia para Enterprise MSP Practice."""
     model_architecture: str
     total_pods_analyzed: int
     failures_observed: int

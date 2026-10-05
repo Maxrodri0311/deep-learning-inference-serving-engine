@@ -1,6 +1,6 @@
 """
 src/data_generator.py - Generador Sintético Estocástico de Telemetría (50,000+ Registros)
-Simula la física real de pods de inferencia de Deep Learning en Inetum para Survival & Hazard Analytics.
+Simula la física real de pods de inferencia de Deep Learning en Enterprise MSP Practice para Survival & Hazard Analytics.
 """
 
 import os
@@ -32,7 +32,7 @@ def generate_synthetic_dataset(
     Genera un dataset sintético de telemetría de inferencia con física de degradación temporal,
     fugas de memoria en tensores, contención de concurrencia y censura a la derecha.
     """
-    print(f"[Data Generator] 🚀 Iniciando generación de {num_records:,} eventos de inferencia para Inetum...")
+    print(f"[Data Generator] 🚀 Iniciando generación de {num_records:,} eventos de inferencia para Enterprise MSP Practice...")
     start_time = time.time()
     np.random.seed(seed)
 
@@ -46,7 +46,7 @@ def generate_synthetic_dataset(
     arch_weights = [0.35, 0.30, 0.20, 0.15]
 
     num_pods = max(500, num_records // 100)
-    pod_ids = [f"pod-inetum-{uuid.uuid4().hex[:6]}" for _ in range(num_pods)]
+    pod_ids = [f"pod-enterprise-msp-{uuid.uuid4().hex[:6]}" for _ in range(num_pods)]
     pod_arch_map = {pid: np.random.choice(architectures, p=arch_weights) for pid in pod_ids}
     
     # Asignación de pod a cada evento
@@ -187,7 +187,7 @@ def generate_synthetic_dataset(
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Generador de telemetría de inferencia para Inetum")
+    parser = argparse.ArgumentParser(description="Generador de telemetría de inferencia para Enterprise MSP Practice")
     parser.add_argument("--records", type=int, default=50000, help="Cantidad de eventos a generar")
     parser.add_argument("--output", type=str, default="data/raw_dataset.parquet", help="Ruta del archivo Parquet")
     parser.add_argument("--seed", type=int, default=42, help="Semilla pseudoaleatoria")

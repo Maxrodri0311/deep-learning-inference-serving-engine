@@ -1,7 +1,7 @@
 """
 tests/benchmark.py - Medición Rigurosa de Latencias p50, p95, p99 y Rendimiento RAM
 Sin placeholders: ejecuta 30 iteraciones reales con time.perf_counter() y tracemalloc
-sobre el dataset de producción de Inetum.
+sobre el dataset de producción de Enterprise MSP Practice.
 """
 
 import os
@@ -25,7 +25,7 @@ from src.data_contracts import HazardPredictionRequest
 
 def run_quantitative_benchmarks(iterations: int = 30):
     print("================================================================================")
-    print(" ⚡ INETUM BENCHMARK SUITE — HARDWARE & LATENCY PROFILING (WINDOWS HOST)")
+    print(" ⚡ Enterprise MSP Practice BENCHMARK SUITE — HARDWARE & LATENCY PROFILING (WINDOWS HOST)")
     print("================================================================================\n")
     
     data_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "raw_dataset.parquet")

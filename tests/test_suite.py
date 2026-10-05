@@ -184,7 +184,7 @@ class TestFastAPIMicroservice:
         res = api_client.get("/health")
         assert res.status_code == 200
         data = res.json()
-        assert data["service"] == "inetum-dl-survival-sandbox"
+        assert data["service"] == "enterprise-dl-survival-sandbox"
         assert data["status"] in ("healthy", "degraded")
 
     def test_summary_endpoint(self, api_client):

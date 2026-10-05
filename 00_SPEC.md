@@ -1,13 +1,13 @@
 # 📐 SPEC & Blueprint: Deep Learning Model Deployment Sandbox (GP-029)
-**Target Company:** Inetum | **Target Role:** Senior Data Scientist  
+**Target Company:** Enterprise MSP Practice | **Target Role:** Senior Data Scientist  
 **Perspective:** Causal & Survival Lifecycle Analytics (`CAUSAL_SURVIVAL`)  
 **Core Algorithm:** Kaplan-Meier Survival Estimator & Cox Proportional Hazards Hazard Modeling  
 **Delivery Paradigm:** `EXPLAINABLE_ANALYTICS` & Real-Time Observability Microservice  
 
 ---
 
-## 🏛️ 1. The Core Business Bottleneck (Inetum Case Study)
-Inetum opera más de 450 instancias y pods de inferencia de Deep Learning para clientes corporativos (modelos de NLP para extracción contractual, visión artificial industrial y recomendación).
+## 🏛️ 1. The Core Business Bottleneck (Enterprise MSP Case Study)
+Enterprise MSP Practice opera más de 450 instancias y pods de inferencia de Deep Learning para clientes corporativos (modelos de NLP para extracción contractual, visión artificial industrial y recomendación).
 - **El Dolor Real:** El monitoreo tradicional basado en promedios estáticos de latencia y tasas de error diarias enmascara la degradación acumulativa por fugas de memoria en VRAM/CUDA y contención de concurrencia.
 - **Impacto Cuantificado:** El 34% de los contenedores experimentan caídas de SLA (>200 ms) tras 12 a 18 horas continuas de servicio, provocando multas por SLA y horas hombre de mantenimiento reactivo valoradas en 180.000 € anuales.
 - **La Solución:** Un sandbox desacoplado que modela el tiempo hasta la falla mediante curvas de supervivencia Kaplan-Meier y calcula Hazard Ratios con regresión de Cox para anticipar violaciones de SLA 4 horas antes de que ocurran.

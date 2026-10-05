@@ -1,7 +1,7 @@
 """
 src/api.py - Microservicio FastAPI de Observabilidad & Sandbox de Inferencia
 Expone endpoints REST documentados en OpenAPI/Swagger para el monitoreo de ciclo de vida
-y scoring de riesgo temporal de contenedores de Deep Learning en Inetum.
+y scoring de riesgo temporal de contenedores de Deep Learning en Enterprise MSP Practice.
 """
 
 import os
@@ -31,7 +31,7 @@ from core_engine import SurvivalEngine
 
 # Metadata OpenAPI Empresarial
 app = FastAPI(
-    title="Inetum Deep Learning Deployment Sandbox & Survival Analytics API",
+    title="Enterprise MSP Practice Deep Learning Deployment Sandbox & Survival Analytics API",
     description=(
         "Microservicio de observabilidad y predicción temporal de violaciones de SLA en pods "
         "de Deep Learning. Implementa estimadores Kaplan-Meier y regresión de riesgos proporcionales "
@@ -44,7 +44,7 @@ app = FastAPI(
         "url": "https://www.linkedin.com/in/maximiliano-rodriguez-982674375/"
     },
     license_info={
-        "name": "Enterprise Private License — Inetum Case Study"
+        "name": "Enterprise Private License — Enterprise MSP Case Study"
     }
 )
 
@@ -82,7 +82,7 @@ async def health_check():
     
     return {
         "status": "healthy" if dataset_exists else "degraded",
-        "service": "inetum-dl-survival-sandbox",
+        "service": "enterprise-dl-survival-sandbox",
         "version": "1.0.0",
         "dataset_ready": dataset_exists,
         "data_path": engine.data_path,

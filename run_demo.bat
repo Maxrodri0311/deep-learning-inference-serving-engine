@@ -2,7 +2,7 @@
 setlocal enabledelayedexpansion
 
 :: ============================================================================
-:: INETUM DEEP LEARNING MODEL DEPLOYMENT SANDBOX (GP-029)
+:: Enterprise MSP Practice DEEP LEARNING MODEL DEPLOYMENT SANDBOX (GP-029)
 :: Automated Execution & Verification Script (Windows Host Physics Standard)
 :: ============================================================================
 
@@ -11,10 +11,10 @@ chcp 65001 > nul
 set "PYTHONIOENCODING=utf-8"
 set "PYTHONUTF8=1"
 
-title "GP-029: Inetum Deep Learning Sandbox & Survival Monitor"
+title "GP-029: Enterprise MSP Practice Deep Learning Sandbox & Survival Monitor"
 
 echo ================================================================================
-echo   🚀 INETUM DEEP LEARNING MODEL DEPLOYMENT SANDBOX (GP-029)
+echo   🚀 Enterprise MSP Practice DEEP LEARNING MODEL DEPLOYMENT SANDBOX (GP-029)
 echo   Lifecycle Observability, Kaplan-Meier Estimator & Cox Hazard Modeling
 echo ================================================================================
 echo.

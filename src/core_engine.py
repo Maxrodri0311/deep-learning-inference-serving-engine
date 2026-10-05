@@ -310,7 +310,7 @@ class SurvivalEngine:
     # 4. REPORTE COMPLETO DE SUPERVIVENCIA & SLA
     # =========================================================================
     def generate_full_report(self, architecture: str = "ONNX-Transformer-Int8") -> SurvivalAnalysisReport:
-        """Genera el reporte ejecutivo completo de ciclo de vida para la dirección de Inetum."""
+        """Genera el reporte ejecutivo completo de ciclo de vida para la dirección de Enterprise MSP Practice."""
         self._ensure_data_exists()
         curve, median_time = self.fit_kaplan_meier(architecture=architecture)
         hazards = self.fit_cox_proportional_hazards(architecture=architecture)
@@ -404,7 +404,7 @@ class SurvivalEngine:
 if __name__ == "__main__":
     engine = SurvivalEngine()
     print("================================================================================")
-    print(" 🚀 INETUM DEEP LEARNING MODEL DEPLOYMENT SANDBOX — CORE ANALYTICS ENGINE")
+    print(" 🚀 Enterprise MSP Practice DEEP LEARNING MODEL DEPLOYMENT SANDBOX — CORE ANALYTICS ENGINE")
     print("================================================================================\n")
 
     print("[1] Resumen de Telemetría Columnar en DuckDB por Arquitectura:")
